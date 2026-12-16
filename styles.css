@@ -1,0 +1,384 @@
+/* ===== Foundation ===== */
+/* Main colors: navy #1f3a5f, teal #2a9d8f, light background #f7f7f2 */
+
+/* Count padding and border inside the width of every element */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f7f7f2;
+}
+
+/* Keep every image inside its parent */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Center the page content and stop it from getting too wide */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 40px 0;
+}
+
+h1,
+h2 {
+  color: #1f3a5f;
+}
+
+a {
+  color: #1f3a5f;
+}
+
+a:hover {
+  color: #2a9d8f;
+}
+
+/* ===== Header and navigation ===== */
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 20px;
+  background-color: #1f3a5f;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo:hover,
+nav a:hover {
+  color: #8fd3c9;
+  text-decoration: underline;
+}
+
+/* ===== Buttons ===== */
+
+nav button,
+.button-link,
+.filter-button,
+.skills-button,
+form button {
+  display: inline-block;
+  padding: 10px 18px;
+  font-size: 16px;
+  color: #ffffff;
+  background-color: #2a9d8f;
+  border: 2px solid #2a9d8f;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav button:hover,
+.button-link:hover,
+.filter-button:hover,
+.skills-button:hover,
+form button:hover {
+  color: #ffffff;
+  background-color: #1f3a5f;
+  border-color: #ffffff;
+}
+
+.filter-button {
+  color: #1f3a5f;
+  background-color: #ffffff;
+  border-color: #1f3a5f;
+}
+
+/* The selected filter button */
+.filter-button.active {
+  color: #ffffff;
+  background-color: #1f3a5f;
+}
+
+/* ===== Home ===== */
+
+#home {
+  text-align: center;
+}
+
+#home h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 20px;
+}
+
+.profile-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.profile img {
+  border-radius: 12px;
+}
+
+.profile p {
+  margin: 5px 0 0;
+  font-weight: bold;
+}
+
+/* ===== About ===== */
+
+.person-name {
+  font-weight: bold;
+  color: #1f3a5f;
+}
+
+/* ===== Projects ===== */
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* The row of project cards */
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Tall enough for the longest description, so the card never changes size */
+.project-card {
+  flex: 1 1 400px;
+  min-height: 540px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.project-card h3 {
+  margin: 10px 0 5px;
+  color: #1f3a5f;
+}
+
+/* Keeps the button in the same place when the text changes */
+.card-text {
+  min-height: 120px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #2a9d8f;
+  border-radius: 12px;
+}
+
+/* ===== Skills ===== */
+
+#skills li {
+  margin-bottom: 8px;
+}
+
+/* ===== Education and experience table ===== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #cccccc;
+}
+
+th {
+  color: #ffffff;
+  background-color: #1f3a5f;
+}
+
+/* ===== Contact form ===== */
+
+form {
+  max-width: 500px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 1px solid #999999;
+  border-radius: 6px;
+}
+
+.counter {
+  margin: 5px 0 0;
+  font-size: 14px;
+  text-align: right;
+}
+
+/* Red error messages under the form fields */
+.error {
+  min-height: 24px;
+  margin: 5px 0 15px;
+  font-size: 16px;
+  color: #c62828;
+}
+
+.thank-you {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2a9d8f;
+}
+
+/* ===== Footer ===== */
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #1f3a5f;
+}
+
+footer a {
+  margin: 0 10px;
+  color: #ffffff;
+}
+
+footer a:hover {
+  color: #8fd3c9;
+}
+
+/* ===== State classes ===== */
+
+.hidden {
+  display: none;
+}
+
+/* ===== Dark mode ===== */
+
+body.dark {
+  color: #eeeeee;
+  background-color: #121826;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark .person-name,
+body.dark .project-card h3 {
+  color: #8fd3c9;
+}
+
+body.dark .project-card,
+body.dark input,
+body.dark textarea {
+  color: #eeeeee;
+  background-color: #1e2638;
+  border-color: #3a4660;
+}
+
+body.dark .filter-button {
+  color: #eeeeee;
+  background-color: #1e2638;
+  border-color: #8fd3c9;
+}
+
+body.dark .filter-button:hover,
+body.dark .filter-button.active {
+  color: #121826;
+  background-color: #8fd3c9;
+}
+
+body.dark .error {
+  color: #ff8a80;
+}
+
+/* ===== Phone layout ===== */
+
+@media (max-width: 600px) {
+  /* Stack the team name and the nav */
+  header {
+    flex-direction: column;
+  }
+
+  /* Stack the nav links */
+  nav {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  #home h1 {
+    font-size: 32px;
+  }
+
+  .profile img {
+    width: 140px;
+  }
+
+  /* One card per row */
+  .project-card {
+    flex-basis: 100%;
+  }
+
+  /* Stack each table row into a block so the table fits on a phone */
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+  }
+
+  td {
+    padding: 4px 10px;
+    border: none;
+  }
+}

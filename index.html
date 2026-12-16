@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Lets phones use their real screen width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Team | Caden Sieger and Alex Saracco Portfolio</title>
+  <!-- All styling is in styles.css -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ 1. HEADER AND NAVIGATION ============ -->
+  <!-- Team name on the left, nav on the right -->
+  <header>
+    <a class="logo" href="#home">Caden Sieger and Alex Saracco</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <!-- Dark mode button (used by JavaScript) -->
+      <button type="button" id="dark-mode-button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 2. HOME ============ -->
+    <section id="home">
+      <h1>Caden Sieger and Alex Saracco</h1>
+      <p class="tagline">We build clear, responsive websites with HTML, CSS and JavaScript.</p>
+      <!-- One profile photo per partner -->
+      <div class="profile-row">
+        <div class="profile">
+          <img src="images/caden.jpg" alt="Portrait of Caden Sieger" width="200" height="200">
+          <p>Caden Sieger</p>
+        </div>
+        <div class="profile">
+          <img src="images/alex.jpg" alt="Portrait of Alex Saracco" width="200" height="200">
+          <p>Alex Saracco</p>
+        </div>
+      </div>
+      <!-- Jumps to the Projects section -->
+      <a class="button-link" href="#projects">View our projects</a>
+    </section>
+
+    <!-- ============ 3. ABOUT ME ============ -->
+    <section id="about">
+      <h2>About us</h2>
+      <!-- One short paragraph per partner -->
+      <p>
+        <span class="person-name">Caden Sieger</span>
+        - I am an IT student at UMB. I currently work and live on campus. I am from Bridgewater MA and went to Bridgewater Raynham Regional High School. In my free time I wrestle. I really like the Boston area, and I am looking for an IT job here after graduation.
+      </p>
+      <p>
+        <span class="person-name">Alex Saracco</span>
+        - I am a junior majoring in Information Technology at UMB. I grew up in Budapest, Hungary, and moved to the United States two years ago. Since then I have become a resident assistant in the UMB residence halls, the event planner for the UMB Jiu Jitsu Club, and an SMP Cadet in ROTC while serving in the National Guard. I am looking for an IT job, either in Boston or back home in Budapest.
+      </p>
+    </section>
+
+    <!-- ============ 4. PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <!-- Filter buttons: data-category must match the categories in script.js -->
+      <div class="filter-row">
+        <button type="button" class="filter-button active" data-category="all">All</button>
+        <button type="button" class="filter-button" data-category="Web">Web</button>
+        <button type="button" class="filter-button" data-category="Data">Data</button>
+        <button type="button" class="filter-button" data-category="Design">Design</button>
+      </div>
+      <!-- JavaScript builds the project cards here -->
+      <div id="project-container" class="card-row"></div>
+    </section>
+
+    <!-- ============ 5. SKILLS ============ -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <!-- Overall skills, not tied to one project -->
+      <ul>
+        <li>Building page structure with semantic HTML</li>
+        <li>Styling and laying out pages with CSS</li>
+        <li>Making pages responsive for phones and laptops</li>
+        <li>Adding interactivity with JavaScript events</li>
+        <li>Checking form input and showing clear error messages</li>
+        <li>Working as a team and explaining our own code</li>
+      </ul>
+    </section>
+
+    <!-- ============ 6. EDUCATION AND EXPERIENCE ============ -->
+    <section id="experience">
+      <h2>Education and experience</h2>
+      <!-- At least two rows for each partner -->
+      <table>
+        <thead>
+          <tr>
+            <th>Where</th>
+            <th>Role or degree</th>
+            <th>Dates</th>
+            <th>What you did</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Caden Sieger: University of Massachusetts Boston</td>
+            <td>B.S. in Information Technology</td>
+            <td>2025 to present</td>
+            <td>IT 240, MSIS 230 L</td>
+          </tr>
+          <tr>
+            <td>Caden Sieger: Burger King</td>
+            <td>Crew Member</td>
+            <td>2023 to present</td>
+            <td>Front and Cashier Work</td>
+          </tr>
+          <tr>
+            <td>Alex Saracco: University of Massachusetts Boston</td>
+            <td>B.S. in Information Technology (junior)</td>
+            <td>Fall 2024 to present</td>
+            <td>Information technology courses, including web development in ITC 240</td>
+          </tr>
+          <tr>
+            <td>Alex Saracco: UMB Residence Life</td>
+            <td>Resident Assistant</td>
+            <td>2025 to present</td>
+            <td>Supports students living in the residence halls and helps build a safe, welcoming community</td>
+          </tr>
+          <tr>
+            <td>Alex Saracco: UMB Jiu Jitsu Club</td>
+            <td>Event Planner</td>
+            <td>Fall 2026 to present</td>
+            <td>Plans and organizes events for the club and its members</td>
+          </tr>
+          <tr>
+            <td>Alex Saracco: National Guard and ROTC</td>
+            <td>SMP Cadet</td>
+            <td>Spring 2025 to present</td>
+            <td>Serves in the National Guard while training in ROTC through the Simultaneous Membership Program</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============ 7. CONTACT ============ -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- novalidate lets our JavaScript show the error messages -->
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <!-- JavaScript writes error messages into the .error paragraphs -->
+        <p id="name-error" class="error"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <p id="email-error" class="error"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" maxlength="200"></textarea>
+        <!-- Live character counter -->
+        <p id="char-counter" class="counter">0/200</p>
+        <p id="message-error" class="error"></p>
+
+        <button type="submit">Send</button>
+      </form>
+      <!-- Thank-you message goes here. It starts hidden. -->
+      <p id="thank-you" class="thank-you hidden"></p>
+
+      <!-- Emails as plain text -->
+      <h3>Email us</h3>
+      <p>Caden Sieger: caden.sieger001@umb.edu</p>
+      <p>Alex Saracco: a.saracco001@umb.edu</p>
+    </section>
+
+  </main>
+
+  <!-- ============ 8. FOOTER ============ -->
+  <footer>
+    <p>Caden Sieger and Alex Saracco</p>
+    <!-- Year is filled in by JavaScript -->
+    <p>&copy; <span id="footer-year"></span></p>
+    <!-- Profile link. target="_blank" opens it in a new tab -->
+    <p>
+      <a href="https://www.linkedin.com/in/alex-saracco-933a93347/" target="_blank" rel="noopener">Alex on LinkedIn</a>
+    </p>
+  </footer>
+
+  <!-- script.js at the bottom of body -->
+  <script src="script.js"></script>
+</body>
+</html>
